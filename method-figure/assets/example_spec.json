@@ -1,0 +1,70 @@
+{
+  "name": "fig_method_example",
+  "columns": 3,
+  "panels": [
+    {
+      "title": "Data collection",
+      "color": "green",
+      "captions": ["Public image datasets", "Duplicates removed", "Train/test split"],
+      "connect": true,
+      "icons": [
+        {"icon": "folders", "labels": ["Source A", "Source B"], "label": "two sources"},
+        {"icon": "funnel", "label": "dedup", "width": 0.8},
+        {"icon": "images", "label": "clean set"}
+      ]
+    },
+    {
+      "title": "Preprocessing",
+      "color": "green",
+      "captions": ["Images resized", "Original vs enhanced"],
+      "connect": true,
+      "icons": [
+        {"icon": "image", "label": "raw photo", "width": 0.9},
+        {"icon": "image", "label": "resized", "size": 6.5, "width": 0.9},
+        {"icon": "image_pair", "labels": ["original", "enhanced"], "width": 1.4, "size": 10}
+      ]
+    },
+    {
+      "title": "Model training",
+      "color": "purple",
+      "captions": ["Pretrained image models", "Linear probe vs fine-tuning"],
+      "connect": true,
+      "icons": [
+        {"icon": "model_list", "names": ["CNN", "Transformer", "Lightweight", "Baseline"], "width": 1.6, "size": 9.5},
+        {"icon": "layers", "frozen": true, "label": "probe", "arrow_after": false},
+        {"icon": "layers", "frozen": false, "label": "fine-tune"}
+      ]
+    },
+    {
+      "title": "Compression",
+      "color": "orange",
+      "captions": ["PTQ vs QAT"],
+      "connect": true,
+      "icons": [
+        {"icon": "block", "inner": "FP32", "label": "32-bit", "size": 11},
+        {"icon": "words", "words": ["PTQ", "QAT"], "width": 0.7},
+        {"icon": "chip", "inner": "INT8", "label": "8-bit", "size": 10.5}
+      ]
+    },
+    {
+      "title": "Edge deployment",
+      "color": "blue",
+      "captions": ["3 device profiles"],
+      "icons": [
+        {"icon": "monitor", "label": "small", "scale": 0.85},
+        {"icon": "monitor", "label": "medium", "scale": 1.0},
+        {"icon": "monitor", "label": "large", "scale": 1.15}
+      ]
+    },
+    {
+      "title": "Evaluation",
+      "color": "gray",
+      "captions": ["Accuracy, recall, F1", "Latency, memory"],
+      "icons": [
+        {"icon": "target", "label": "accuracy"},
+        {"icon": "stopwatch", "label": "latency"},
+        {"icon": "ram", "label": "memory", "width": 1.2}
+      ]
+    }
+  ]
+}
